@@ -5,7 +5,6 @@ I find security problems in web apps, mobile apps and APIs, and I build software
 - **Bug bounty:** active on Bugcrowd, HackerOne and Intigriti
 - **Responsible disclosure:** reported 23 findings to five large organisations in Sri Lanka in November and December 2026, and sent Sri Lanka CERT a technical report on malware spreading through WhatsApp
 - **Freelance development:** since April 2025, including an Android app, two laboratory systems and a printing press system
-- **Education:** HND in Information Technology (SLIATE), then BSc (Hons) Cyber Security and Digital Forensics top-up from January 2027 (Kingston University, at ESOFT)
 
 **Open to cybersecurity, SOC and IT roles in Sri Lanka or remote.**
 
